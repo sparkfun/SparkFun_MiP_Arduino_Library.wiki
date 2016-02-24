@@ -8,4 +8,8 @@ Thus far MiP_commands.cpp has been an implementation of each of the messages des
  * Deciding on a strategy for creating enums.  Right now, sounds are in a file separate from all other enums.  Should the other enums get their own file?  How many values or which values should get an enum?
  * Similar to the above, select a style guide and stick with it.
 
+A possible implementation:
+
+![MiP Class Diagram](http://www.trassare.com/wp-content/uploads/2016/02/MiP-Class-Diagram.png)
+
 Thoughts?
